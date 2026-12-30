@@ -60,7 +60,7 @@ export default function Navbar() {
                 +263 776476365 +2785346757
               </a>
               <a
-                href="mailto:info@mthembo.co.zw"
+                href="mailto:cnaengineers9@gmail.com"
                 className="mono-fine hidden md:inline hover:text-[#C9AB74] transition-colors"
               >
                 INFO@MTHEMBOCIVILENGINEERS.CO.ZA
@@ -165,7 +165,7 @@ export default function Navbar() {
               <a href="tel:+263123456789" className="mono-label text-[#C9AB74]">
                 +263 123 456 789
               </a>
-              <a href="mailto:info@mthembo.co.zw" className="mono-label text-[#C9AB74]">
+              <a href="mailto:cnaengineers9@gmail.com" className="mono-label text-[#C9AB74]">
                 INFO@MTHEMBO.CO.ZW
               </a>
             </div>

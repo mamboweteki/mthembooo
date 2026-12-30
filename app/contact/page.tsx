@@ -87,7 +87,7 @@ export default function ContactPage() {
           <div className="grid sm:grid-cols-3 border-t border-[rgba(250,249,245,0.18)]">
             {[
               { label: "Telephone", value: "+263776476365 +27785346757", href: "tel:+27785346757" },
-              { label: "Email", value: "info@mthembocivilengineers.co.zw", href: "mailto:info@mthembocivilengineers.co.zw" },
+              { label: "Email", value: "cnaengineers9@gmail.com", href: "mailto:cnaengineers9@gmail.com" },
               { label: "WhatsApp", value: "+27785346757", href: "https://wa.me/27785346757" },
             ].map((c, i) => (
               <div

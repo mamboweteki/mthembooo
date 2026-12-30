@@ -88,6 +88,26 @@ export default function HomePage() {
           <div className="absolute inset-0 draft-grid-dark opacity-30" />
         </div>
 
+        {/* Service category slideshow */}
+        <div className="hidden lg:block mb-12">
+          <p className="mono-label text-[#C9AB74] text-[14px] mb-4">OUR SERVICES</p>
+          <div className="grid lg:grid-cols-5 gap-3">
+            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Brickwork & Plastering</button>
+            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Roofing & Timberwork</button>
+            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Renovations & Refurbishing</button>
+            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Painting</button>
+            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Plumbing</button>
+          </div>
+        </div>
+
+        {/* Diaspora banner */}
+        <div className="bg-[#123528] text-[#FAF9F5] text-center py-12 px-4 md:px-20 rounded-t-3xl md:rounded-t-3xl mt-8 md:mt-0">
+          <div className="inline-block">
+            <p className="text-[20px] font-bold tracking-[-0.03em] mb-2">Are in diaspora?</p>
+            <p className="text-[16px] opacity-80">We build while you are away</p>
+          </div>
+        </div>
+
         <div className="absolute right-5 md:right-9 top-[150px] bottom-24 hidden lg:flex items-center">
           <span className="axis-label text-[rgba(250,249,245,0.45)]">
             17°49&apos;S 31°02&apos;E — PLATE 00 / HARARE &amp; JOHANNESBURG

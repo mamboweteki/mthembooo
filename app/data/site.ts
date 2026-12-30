@@ -190,6 +190,11 @@ export const PROJECT_CATEGORIES = [
   "Industrial",
   "Institutional",
   "Hospitality",
+  "Brickwork & Plastering",
+  "Roofing & Timberwork",
+  "Renovations & Refurbishing",
+  "Painting",
+  "Plumbing",
 ];
 
 export type Service = {
@@ -321,6 +326,66 @@ export const SERVICES: Service[] = [
       "Code compliance",
     ],
     deliverables: "Calculations, drawings, specifications and site reports",
+  },
+  {
+    num: "09",
+    title: "Brickwork & Plastering",
+    discipline: "Masonry / Finishes",
+    description:
+      "Quality bricklaying and plastering work for structural walls, partitions and decorative finishes. Expertise in local materials and traditional techniques combined with modern standards.",
+    details: [
+      "Brickwall construction",
+      "Partition walling",
+      "Decorative plasterwork",
+      "Rendering and smooth finishes",
+      "Curing and protection",
+    ],
+    deliverables: "Structural walls, finished partitions and decorative mouldings",
+  },
+  {
+    num: "10",
+    title: "Roofing & Timberwork",
+    discipline: "Roofing / Carpentry",
+    description:
+      "Roof construction, repair and refurbishment using timber frames and coverings. Expertise in truss design, roofing materials and waterproofing systems for tropical and coastal climates.",
+    details: [
+      "Roof truss construction",
+      "Tile and sheet roofing",
+      "Timber framing and repairs",
+      "Waterproofing and insulation",
+      "Roof maintenance and inspection",
+    ],
+    deliverables: "Roof structure, covering and waterproofing system",
+  },
+  {
+    num: "11",
+    title: "Painting",
+    discipline: "Finishes / Coatings",
+    description:
+      "Interior and exterior painting services with proper surface preparation, colour consultation and durable coatings. Expertise in weather-resistant paints and decorative finishes.",
+    details: [
+      "Surface preparation and priming",
+      "Interior painting",
+      "Exterior painting",
+      "Decorative finishes",
+      "Coating systems",
+    ],
+    deliverables: "Painted surfaces with specified finish and durability",
+  },
+  {
+    num: "12",
+    title: "Plumbing",
+    discipline: "MEP / Building Services",
+    description:
+      "Complete plumbing installations, repairs and maintenance for residential, commercial and industrial properties. Expertise in water supply, drainage and sanitation systems compliant with local codes.",
+    details: [
+      "Water supply installations",
+      "Drainage and sewage systems",
+      "Sanitary fittings and fixtures",
+      "Gas piping",
+      "Maintenance and repairs",
+    ],
+    deliverables: "Functional plumbing system compliant with codes",
   },
 ];
 

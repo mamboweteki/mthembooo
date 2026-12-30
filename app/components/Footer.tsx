@@ -66,7 +66,7 @@ export default function Footer() {
                   <a href="tel:+263123456789" className="block hover:text-[#FAF9F5]">
                     +263776476365  +27785346757
                   </a>
-                  <a href="mailto:info@mthembo.co.zw" className="block hover:text-[#FAF9F5]">
+                  <a href="mailto:cnaengineers9@gmail.com" className="block hover:text-[#FAF9F5]">
                     info@mthembocivilengineers.co.zw
                   </a>
                   <p className="pt-2 leading-relaxed">
