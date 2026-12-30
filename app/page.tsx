@@ -72,20 +72,21 @@ export default function HomePage() {
           ========================================================== */}
       <section className="relative min-h-[92vh] flex flex-col justify-end bg-[#101913] text-[#FAF9F5] overflow-hidden">
         <div className="absolute inset-0">
+          {/* Industrial background hero image */}
           <img
-            src="/media/hero-field.jpg"
-            alt="Construction crew on a reinforced concrete deck"
-            className="w-full h-full object-cover object-[center_42%]"
+            src="/media/industrial-007.jpg"
+            alt="Construction site with heavy machinery"
+            className="w-full h-full object-cover object-[center_50%]"
             fetchPriority="high"
           />
           <div
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(90deg, rgba(9,16,12,0.92) 0%, rgba(9,16,12,0.72) 44%, rgba(9,16,12,0.22) 100%), linear-gradient(0deg, rgba(9,16,12,0.9) 0%, rgba(9,16,12,0.05) 48%, rgba(9,16,12,0.38) 100%)",
+                "linear-gradient(90deg, rgba(9,16,12,0.85) 0%, rgba(9,16,12,0.55) 44%, rgba(9,16,12,0.15) 100%), linear-gradient(0deg, rgba(9,16,12,0.7) 0%, rgba(9,16,12,0.1) 48%, rgba(9,16,12,0.25) 100%)",
             }}
           />
-          <div className="absolute inset-0 draft-grid-dark opacity-30" />
+          <div className="absolute inset-0 draft-grid-dark opacity-50" />
         </div>
 
         {/* Service category slideshow */}
