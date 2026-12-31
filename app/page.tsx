@@ -102,12 +102,7 @@ export default function HomePage() {
         </div>
 
         {/* Diaspora banner */}
-        <div className="bg-[#123528] text-[#FAF9F5] text-center py-12 px-4 md:px-20 rounded-t-3xl md:rounded-t-3xl mt-8 md:mt-0">
-          <div className="inline-block">
-            <p className="text-[20px] font-bold tracking-[-0.03em] mb-2">Are in diaspora?</p>
-            <p className="text-[16px] opacity-80">We build while you are away</p>
-          </div>
-        </div>
+        
 
         <div className="absolute right-5 md:right-9 top-[150px] bottom-24 hidden lg:flex items-center">
           <span className="axis-label text-[rgba(250,249,245,0.45)]">
