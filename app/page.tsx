@@ -110,7 +110,7 @@ export default function HomePage() {
           </span>
         </div>
 
-        <div className="shell relative pt-[145px] md:pt-[165px] pb-8">
+        <div className="shell relative pt-[180px] md:pt-[200px] pb-8">
           <Reveal>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mono-label text-[#C9AB74] mb-7 md:mb-9">
               <span className="crosshair" />
