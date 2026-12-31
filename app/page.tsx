@@ -2,6 +2,7 @@ import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { Arrow, DimensionRule, LineLink, SectionIndex } from "@/components/Primitives";
 import ServiceSlideshow from "@/components/ServiceSlideshow";
+import ServiceBannerSlideshow from "@/components/ServiceBannerSlideshow";
 import { PROJECTS, STATS } from "@/data/site";
 
 const DIRECTORY = [
@@ -181,6 +182,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Service Banner Slideshow */}
+      <ServiceBannerSlideshow />
 
       {/* ==========================================================
           01 / BRIEF STATEMENT — restrained, compact

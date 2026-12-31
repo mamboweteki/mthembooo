@@ -678,7 +678,7 @@ export const TEAM: TeamMember[] = [
   {
     id: 1,
     index: "01",
-    name: "John Mthembo",
+    name: "Christopher Dube",
     role: "Founder & CEO",
     image: "/team-manager.jpg",
     portrait: true,
@@ -688,7 +688,7 @@ export const TEAM: TeamMember[] = [
   {
     id: 2,
     index: "02",
-    name: "Sarah Ndlovu",
+    name: "Chief Engineer",
     role: "Chief Engineer",
     image: "/team-1.jpg",
     portrait: true,
@@ -698,7 +698,7 @@ export const TEAM: TeamMember[] = [
   {
     id: 3,
     index: "03",
-    name: "Michael Khumalo",
+    name: "Operations Manager",
     role: "Operations Manager",
     image: "/team-2.jpg",
     portrait: true,
@@ -708,7 +708,7 @@ export const TEAM: TeamMember[] = [
   {
     id: 4,
     index: "04",
-    name: "Grace Moyo",
+    name: "Architect",
     role: "Architect",
     image: "/team-3.jpg",
     portrait: true,
@@ -718,7 +718,7 @@ export const TEAM: TeamMember[] = [
   {
     id: 5,
     index: "05",
-    name: "David Sibanda",
+    name: "Project Manager",
     role: "Project Manager",
     image: "/media/site-steel.jpg",
     portrait: false,
@@ -728,7 +728,7 @@ export const TEAM: TeamMember[] = [
   {
     id: 6,
     index: "06",
-    name: "Patience Nkomo",
+    name: "Financial Controller",
     role: "Financial Controller",
     image: "/media/blueprint-desk.jpg",
     portrait: false,
