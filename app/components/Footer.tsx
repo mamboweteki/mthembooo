@@ -67,7 +67,7 @@ export default function Footer() {
                     +263776476365  +27785346757
                   </a>
                   <a href="mailto:cnaengineers9@gmail.com" className="block hover:text-[#FAF9F5]">
-                    info@mthembocivilengineers.co.zw
+                    cnaengineers9@gmail.com
                   </a>
                   <p className="pt-2 leading-relaxed">
                     Harare, Zimbabwe
@@ -77,27 +77,6 @@ export default function Footer() {
                 </div>
               </div>
 
-              <div>
-                <div className="mono-fine text-[#C9AB74] mb-4">FOLLOW</div>
-                <div className="flex flex-wrap gap-3">
-                  {[
-                    { label: "FB", href: "https://facebook.com" },
-                    { label: "IG", href: "https://instagram.com" },
-                    { label: "IN", href: "https://linkedin.com" },
-                    { label: "WA", href: "https://wa.me/263123456789" },
-                  ].map((s) => (
-                    <a
-                      key={s.label}
-                      href={s.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="mono-label w-10 h-10 flex items-center justify-center border border-[rgba(250,249,245,0.22)] hover:border-[#C9AB74] hover:text-[#C9AB74] transition-colors"
-                    >
-                      {s.label}
-                    </a>
-                  ))}
-                </div>
-              </div>
             </div>
           </div>
         </div>

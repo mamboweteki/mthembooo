@@ -167,27 +167,6 @@ export default function ContactPage() {
                 ))}
               </div>
 
-              <div className="mt-10">
-                <DimensionRule label="DIRECT" dark />
-                <div className="flex flex-wrap gap-3 mt-6">
-                  {[
-                    { label: "FB", href: "https://facebook.com" },
-                    { label: "IG", href: "https://instagram.com" },
-                    { label: "IN", href: "https://linkedin.com" },
-                    { label: "WA", href: "https://wa.me/263123456789" },
-                  ].map((s) => (
-                    <a
-                      key={s.label}
-                      href={s.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="mono-label w-11 h-11 flex items-center justify-center border border-[rgba(250,249,245,0.24)] hover:border-[#C9AB74] hover:text-[#C9AB74] transition-colors"
-                    >
-                      {s.label}
-                    </a>
-                  ))}
-                </div>
-              </div>
             </div>
 
             {/* Right form */}

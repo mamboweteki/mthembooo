@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { Arrow, DimensionRule, LineLink, SectionIndex } from "@/components/Primitives";
+import ServiceSlideshow from "@/components/ServiceSlideshow";
 import { PROJECTS, STATS } from "@/data/site";
 
 const DIRECTORY = [
@@ -90,19 +91,14 @@ export default function HomePage() {
         </div>
 
         {/* Service category slideshow */}
-        <div className="hidden lg:block mb-12">
-          <p className="mono-label text-[#C9AB74] text-[14px] mb-4">OUR SERVICES</p>
-          <div className="grid lg:grid-cols-5 gap-3">
-            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Brickwork & Plastering</button>
-            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Roofing & Timberwork</button>
-            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Renovations & Refurbishing</button>
-            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Painting</button>
-            <button type="button" className="px-4 py-2 mono-label border transition-colors bg-[#123528] text-[#FAF9F5] border-[#123528]">Plumbing</button>
-          </div>
-        </div>
+        <ServiceSlideshow />
 
         {/* Diaspora banner */}
-        
+        <div className="absolute left-0 right-0 top-[130px] hidden lg:flex justify-center z-10">
+          <div className="bg-[#C9AB74] text-[#0F241B] px-6 py-2 mono-label text-[13px] font-bold tracking-wide">
+            WE BUILD WHILE YOU ARE AWAY
+          </div>
+        </div>
 
         <div className="absolute right-5 md:right-9 top-[150px] bottom-24 hidden lg:flex items-center">
           <span className="axis-label text-[rgba(250,249,245,0.45)]">
@@ -353,7 +349,7 @@ export default function HomePage() {
                 +263 123 456 789
               </a>
               <div className="mono-fine text-[rgba(250,249,245,0.45)] mt-3">
-                HARARE · JOHANNESBURG · INFO@MTHEMBO.CO.ZW
+                HARARE · JOHANNESBURG · cnaengineers9@gmail.com
               </div>
             </div>
             <div className="md:col-span-6 flex flex-wrap md:justify-end gap-4">
