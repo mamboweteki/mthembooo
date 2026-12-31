@@ -103,14 +103,13 @@ export default function Footer() {
           </div>
           <div>© {new Date().getFullYear()} MTHEMBO ENGINEERS &amp; PROJECTS</div>
           <div className="md:text-right">
-            WEB BY{" "}
             <a
-              href="https://mambotechs.com"
+              href="https://wa.me/263782936462"
               target="_blank"
               rel="noreferrer"
               className="text-[#C9AB74] hover:text-[#FAF9F5] transition-colors"
             >
-              MAMBO TECHNOLOGIES
+              WHATSAPP US
             </a>
           </div>
         </div>
