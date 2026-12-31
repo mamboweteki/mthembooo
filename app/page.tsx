@@ -343,10 +343,10 @@ export default function HomePage() {
             <div className="md:col-span-6">
               <div className="mono-fine text-[rgba(250,249,245,0.45)] mb-2">DIRECT LINE</div>
               <a
-                href="tel:+263123456789"
+                href="tel:+27785346757"
                 className="text-[24px] font-bold tracking-[-0.03em] hover:text-[#C9AB74] transition-colors"
               >
-                +263 123 456 789
+                +27 785 346 757
               </a>
               <div className="mono-fine text-[rgba(250,249,245,0.45)] mt-3">
                 HARARE · JOHANNESBURG · cnaengineers9@gmail.com
