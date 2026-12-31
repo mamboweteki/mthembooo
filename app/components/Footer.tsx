@@ -62,6 +62,7 @@ export default function Footer() {
             <div className="space-y-8">
               <div>
                 <div className="mono-fine text-[#C9AB74] mb-5">CONTACT</div>
+<!-- Updated: 2026-12-31 -->
                 <div className="space-y-3 text-[13px] text-[rgba(250,249,245,0.72)]">
                   <a href="tel:+263123456789" className="block hover:text-[#FAF9F5]">
                     +263776476365  +27785346757
