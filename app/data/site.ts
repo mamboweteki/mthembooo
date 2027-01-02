@@ -19,7 +19,7 @@ export const PROJECTS: Project[] = [
     title: "Modern Family Home",
     category: "Residential",
     location: "Harare, Zimbabwe",
-    image: "/media/house-modern.jpg",
+    image: "/media/project-structure.jpg",
     description:
       "A four-bedroom residence organised around a single open-plan living volume, with deep overhangs for shade and cross-ventilation. Cast in-situ structural frame with locally sourced masonry infill.",
     year: "2024",
@@ -47,7 +47,7 @@ export const PROJECTS: Project[] = [
     title: "Luxury Apartments",
     category: "Residential",
     location: "Harare, Zimbabwe",
-    image: "/media/house-executive.jpg",
+    image: "/media/project-concrete.jpg",
     description:
       "High-end apartment complex with premium finishes, secure access control, backup power and water reticulation designed for uninterrupted occupation.",
     year: "2024",
@@ -75,7 +75,7 @@ export const PROJECTS: Project[] = [
     title: "Townhouse Development",
     category: "Residential",
     location: "Pretoria, SA",
-    image: "/media/house-two-storey.jpg",
+    image: "/media/site-crew.jpg",
     description:
       "A cluster of contemporary townhouses set within shared landscaped courtyards, delivered with repeatable modular detailing to control cost and programme.",
     year: "2024",
@@ -89,7 +89,7 @@ export const PROJECTS: Project[] = [
     title: "Retail Center",
     category: "Commercial",
     location: "Harare, Zimbabwe",
-    image: "/media/project-concrete2.jpg",
+    image: "/media/industrial-002.jpg",
     description:
       "Contemporary shopping centre with diverse retail and dining tenancies, covered parking, generator backup and a central circulation court.",
     year: "2023",
@@ -103,7 +103,7 @@ export const PROJECTS: Project[] = [
     title: "Estate Development",
     category: "Residential",
     location: "Harare, Zimbabwe",
-    image: "/media/house-residence.jpg",
+    image: "/media/industrial-004.jpg",
     description:
       "Gated residential estate comprising luxury homes, clubhouse and recreational facilities, delivered in phased construction packages with shared civil infrastructure.",
     year: "2024",
@@ -117,7 +117,7 @@ export const PROJECTS: Project[] = [
     title: "Office Tower",
     category: "Commercial",
     location: "Johannesburg, SA",
-    image: "/media/project-crane.jpg",
+    image: "/media/project-crane2.jpg",
     description:
       "Premium office tower with state-of-the-art business facilities, post-tensioned floor plates and a full-height glazed curtain wall.",
     year: "2022",
@@ -131,7 +131,7 @@ export const PROJECTS: Project[] = [
     title: "School Complex",
     category: "Institutional",
     location: "Harare, Zimbabwe",
-    image: "/media/project-structure.jpg",
+    image: "/media/site-planning.jpg",
     description:
       "Modern educational facility with classrooms, science laboratories, administration block and sports facilities arranged around sheltered circulation.",
     year: "2023",
@@ -145,7 +145,7 @@ export const PROJECTS: Project[] = [
     title: "Healthcare Center",
     category: "Institutional",
     location: "Bulawayo, Zimbabwe",
-    image: "/media/house-interior.jpg",
+    image: "/media/project-frame.jpg",
     description:
       "Medical centre built around clinical adjacency requirements, with reinforced radiation shielding, redundancy in power and cleanable surface finishes.",
     year: "2024",
@@ -159,7 +159,7 @@ export const PROJECTS: Project[] = [
     title: "Hotel Development",
     category: "Hospitality",
     location: "Victoria Falls, Zimbabwe",
-    image: "/media/house-timber.jpg",
+    image: "/media/industrial-006.jpg",
     description:
       "Luxury hotel with views over the Falls, structured around a hospitality courtyard with guest suites, conference facilities and full back-of-house plant.",
     year: "2023",
@@ -173,7 +173,7 @@ export const PROJECTS: Project[] = [
     title: "Manufacturing Plant",
     category: "Industrial",
     location: "Johannesburg, SA",
-    image: "/media/warehouse-2.jpg",
+    image: "/media/industrial-008.jpg",
     description:
       "Advanced manufacturing facility with automated production lines, heavy-duty floor slabs, overhead crane rails and dedicated utility substations.",
     year: "2022",

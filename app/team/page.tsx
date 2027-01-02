@@ -149,7 +149,7 @@ export default function TeamPage() {
                 the people who were glad they built with us.”
               </blockquote>
               <div className="border-t border-[#141714]/22 mt-8 pt-6 mono-fine text-[#141714]/55">
-                JOHN MTHEMBO · FOUNDER &amp; CEO · EST. 2015
+                CHRISTOPHER DUBE · FOUNDER &amp; CEO · EST. 2015
               </div>
             </Reveal>
           </div>

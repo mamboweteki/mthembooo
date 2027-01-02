@@ -85,7 +85,7 @@ export default function HomePage() {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(90deg, rgba(9,16,12,0.85) 0%, rgba(9,16,12,0.55) 44%, rgba(9,16,12,0.15) 100%), linear-gradient(0deg, rgba(9,16,12,0.7) 0%, rgba(9,16,12,0.1) 48%, rgba(9,16,12,0.25) 100%)",
+                "linear-gradient(90deg, rgba(9,16,12,0.92) 0%, rgba(9,16,12,0.65) 44%, rgba(9,16,12,0.25) 100%), linear-gradient(0deg, rgba(9,16,12,0.8) 0%, rgba(9,16,12,0.15) 48%, rgba(9,16,12,0.35) 100%)",
             }}
           />
           <div className="absolute inset-0 draft-grid-dark opacity-50" />
@@ -109,11 +109,11 @@ export default function HomePage() {
 
         <div className="shell relative pt-[120px] md:pt-[140px] pb-8">
           <Reveal>
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mono-label text-[#C9AB74] mb-7 md:mb-9">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mono-label text-[#C9AB74] mb-7 md:mb-9 font-semibold">
               <span className="crosshair" />
-              <span>CONSTRUCTION &amp; CIVIL ENGINEERING</span>
-              <span className="text-[rgba(250,249,245,0.4)]">/</span>
-              <span className="text-[rgba(250,249,245,0.62)]">EST. 2015</span>
+              <span className="text-[#FAF9F5]">CONSTRUCTION &amp; CIVIL ENGINEERING</span>
+              <span className="text-[rgba(250,249,245,0.6)]">/</span>
+              <span className="text-[rgba(250,249,245,0.8)]">EST. 2015</span>
             </div>
           </Reveal>
 
@@ -129,7 +129,7 @@ export default function HomePage() {
 
           <div className="grid lg:grid-cols-12 gap-10 items-end mt-10 md:mt-14">
             <Reveal delay={170} className="lg:col-span-6">
-              <p className="body-copy text-[rgba(250,249,245,0.8)] max-w-[500px]">
+              <p className="body-copy text-[#FAF9F5] max-w-[500px]">
                 We design, build and deliver residential, commercial and civil works across Zimbabwe
                 and South Africa. Grounded in the ground itself.
               </p>

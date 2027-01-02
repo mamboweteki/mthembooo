@@ -8,31 +8,31 @@ const SERVICE_BANNERS = [
   {
     title: "Brickwork & Plastering",
     description: "Quality bricklaying and plastering work for structural walls, partitions and decorative finishes.",
-    image: "/media/project-concrete2.jpg",
+    image: "/media/project-concrete.jpg",
     href: "/services/brickwork-plastering",
   },
   {
     title: "Roofing & Timberwork",
     description: "Roof construction, repair and refurbishment using timber frames and coverings.",
-    image: "/media/house-timber.jpg",
+    image: "/media/project-structure.jpg",
     href: "/services/roofing-timberwork",
   },
   {
     title: "Renovations & Refurbishing",
     description: "Structural and architectural transformation of existing spaces.",
-    image: "/media/house-modern.jpg",
+    image: "/media/site-crew.jpg",
     href: "/services/renovations-refurbishing",
   },
   {
     title: "Painting",
     description: "Interior and exterior painting services with proper surface preparation.",
-    image: "/media/house-executive.jpg",
+    image: "/media/industrial-004.jpg",
     href: "/services/painting",
   },
   {
     title: "Plumbing",
     description: "Complete plumbing installations, repairs and maintenance.",
-    image: "/media/industrial-003.jpg",
+    image: "/media/industrial-002.jpg",
     href: "/services/plumbing",
   },
 ];
@@ -56,19 +56,19 @@ export default function ServiceBannerSlideshow() {
         <img
           src={currentBanner.image}
           alt={currentBanner.title}
-          className="w-full h-full object-cover opacity-40"
+          className="w-full h-full object-cover opacity-30"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#141714] via-[#141714]/80 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#141714] via-[#141714]/90 to-[#141714]/60" />
       </div>
 
       <div className="shell relative py-20 md:py-28">
         <div className="grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7">
-            <div className="mono-label text-[#C9AB74] mb-4">SERVICE SPOTLIGHT</div>
-            <h2 className="display-lg mb-6">
+            <div className="mono-label text-[#C9AB74] mb-4 font-semibold">SERVICE SPOTLIGHT</div>
+            <h2 className="display-lg mb-6 text-[#FAF9F5]">
               {currentBanner.title}
             </h2>
-            <p className="body-copy text-[rgba(250,249,245,0.76)] max-w-[600px] mb-8">
+            <p className="body-copy text-[#FAF9F5] max-w-[600px] mb-8">
               {currentBanner.description}
             </p>
             <Link
