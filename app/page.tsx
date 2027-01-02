@@ -346,14 +346,28 @@ export default function HomePage() {
           <div className="grid md:grid-cols-12 gap-8 items-end mt-12 border-t border-[rgba(250,249,245,0.18)] pt-8">
             <div className="md:col-span-6">
               <div className="mono-fine text-[rgba(250,249,245,0.45)] mb-2">DIRECT LINE</div>
-              <a
-                href="tel:+27785346757"
-                className="text-[24px] font-bold tracking-[-0.03em] hover:text-[#C9AB74] transition-colors"
-              >
-                +27 785 346 757
-              </a>
+              <div className="space-y-2">
+                <a
+                  href="tel:+27785346757"
+                  className="text-[20px] font-bold tracking-[-0.03em] hover:text-[#C9AB74] transition-colors block"
+                >
+                  +27 785 346 757
+                </a>
+                <a
+                  href="tel:+27787777458"
+                  className="text-[20px] font-bold tracking-[-0.03em] hover:text-[#C9AB74] transition-colors block"
+                >
+                  +27 787 777 458
+                </a>
+                <a
+                  href="tel:+26377676476365"
+                  className="text-[20px] font-bold tracking-[-0.03em] hover:text-[#C9AB74] transition-colors block"
+                >
+                  +263 776 764 763 65
+                </a>
+              </div>
               <div className="mono-fine text-[rgba(250,249,245,0.45)] mt-3">
-                HARARE · JOHANNESBURG · cnaengineers9@gmail.com
+                HARARE · BULAWAYO · JOHANNESBURG · cnaengineers9@gmail.com
               </div>
             </div>
             <div className="md:col-span-6 flex flex-wrap md:justify-end gap-4">

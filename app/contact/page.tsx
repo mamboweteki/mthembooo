@@ -137,15 +137,31 @@ export default function ContactPage() {
                   <div className="mono-fine text-[rgba(250,249,245,0.48)] mt-2">
                     17°49&apos;S 31°02&apos;E
                   </div>
+                  <div className="mono-fine text-[rgba(250,249,245,0.72)] mt-2">
+                    58 Marlbrow Court cnr Pretoria Street
+                  </div>
                 </div>
                 <div className="py-7 border-b border-[rgba(250,249,245,0.16)]">
                   <div className="flex items-center justify-between mono-fine text-[#C9AB74] mb-3">
-                    <span>OFFICE 02 / SOUTH AFRICA</span>
+                    <span>OFFICE 02 / REGIONAL OFFICE</span>
                     <span className="crosshair" />
                   </div>
-                  <div className="text-[20px] font-bold tracking-[-0.03em]">Johannesburg, South Africa</div>
+                  <div className="text-[20px] font-bold tracking-[-0.03em]">Bulawayo, Zimbabwe</div>
+                  <div className="mono-fine text-[rgba(250,249,245,0.48)] mt-2">
+                    20°09&apos;S 28°35&apos;E
+                  </div>
+                </div>
+                <div className="py-7 border-b border-[rgba(250,249,245,0.16)]">
+                  <div className="flex items-center justify-between mono-fine text-[#C9AB74] mb-3">
+                    <span>OFFICE 03 / SOUTH AFRICA</span>
+                    <span className="crosshair" />
+                  </div>
+                  <div className="text-[20px] font-bold tracking-[-0.03em]">Johannesburg, Gauteng</div>
                   <div className="mono-fine text-[rgba(250,249,245,0.48)] mt-2">
                     26°12&apos;S 28°02&apos;E
+                  </div>
+                  <div className="mono-fine text-[rgba(250,249,245,0.72)] mt-2">
+                    Bunket 2198 Berea JHB
                   </div>
                 </div>
               </div>

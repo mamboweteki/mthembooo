@@ -66,7 +66,7 @@ export default function ProjectsPage() {
                   className="w-full h-full object-cover photo-archival"
                 />
                 <span className="absolute bottom-3 left-3 mono-fine bg-[#F4F2EC] text-[#141714] px-3 py-1.5">
-                  PLATE {PROJECTS[0].ref} / {PROJECTS[0].title.toUpperCase()}
+                  PLATE {PROJECTS[0].ref}
                 </span>
               </div>
               {PLATE_STRAY.map((p) => (

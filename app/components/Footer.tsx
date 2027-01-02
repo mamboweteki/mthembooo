@@ -63,8 +63,14 @@ export default function Footer() {
               <div>
                 <div className="mono-fine text-[#C9AB74] mb-5">CONTACT</div>
                 <div className="space-y-3 text-[13px] text-[rgba(250,249,245,0.72)]">
-                  <a href="tel:+263123456789" className="block hover:text-[#FAF9F5]">
-                    +263776476365  +27785346757
+                  <a href="tel:+27785346757" className="block hover:text-[#FAF9F5]">
+                    +27 785 346 757
+                  </a>
+                  <a href="tel:+27787777458" className="block hover:text-[#FAF9F5]">
+                    +27 787 777 458
+                  </a>
+                  <a href="tel:+26377676476365" className="block hover:text-[#FAF9F5]">
+                    +263 776 764 763 65
                   </a>
                   <a href="mailto:cnaengineers9@gmail.com" className="block hover:text-[#FAF9F5]">
                     cnaengineers9@gmail.com
@@ -72,7 +78,14 @@ export default function Footer() {
                   <p className="pt-2 leading-relaxed">
                     Harare, Zimbabwe
                     <br />
-                    Johannesburg, South Africa
+                    Bulawayo, Zimbabwe
+                    <br />
+                    Johannesburg, Gauteng
+                  </p>
+                  <p className="pt-2 leading-relaxed">
+                    58 Marlbrow Court cnr Pretoria Street
+                    <br />
+                    Bunket 2198 Berea JHB
                   </p>
                 </div>
               </div>
@@ -103,13 +116,14 @@ export default function Footer() {
           </div>
           <div>© {new Date().getFullYear()} MTHEMBO ENGINEERS &amp; PROJECTS</div>
           <div className="md:text-right">
+            WEB BY{" "}
             <a
               href="https://wa.me/263782936462"
               target="_blank"
               rel="noreferrer"
               className="text-[#C9AB74] hover:text-[#FAF9F5] transition-colors"
             >
-              WHATSAPP US
+              WHATSAPP
             </a>
           </div>
         </div>

@@ -102,11 +102,8 @@ export default function ProjectsIndex() {
                           <div className="mono-fine text-[#AF8C4A] mb-1.5">
                             {p.category} / {p.location} / {p.year}
                           </div>
-                          <h2 className="text-[clamp(1.25rem,2.2vw,1.9rem)] font-extrabold tracking-[-0.035em] uppercase group-hover:text-[#123528] transition-colors">
-                            {p.title}
-                          </h2>
+                          <div className="mono-fine text-[#141714]/45 pt-1">{p.area}</div>
                         </div>
-                        <span className="mono-fine text-[#141714]/45 pt-1">{p.area}</span>
                       </figcaption>
                     </figure>
                   </button>
@@ -148,9 +145,8 @@ export default function ProjectsIndex() {
               <div className="mono-fine text-[#AF8C4A] mb-4">
                 {active.category} / {active.year}
               </div>
-              <h2 className="display-lg mb-8">{active.title}</h2>
               <div className="aspect-[16/10] overflow-hidden bg-[#dedad0] border border-[#141714]/16">
-                <img src={active.image} alt={active.title} className="w-full h-full object-cover" />
+                <img src={active.image} alt={active.ref} className="w-full h-full object-cover" />
               </div>
 
               <div className="grid md:grid-cols-12 gap-8 mt-10">

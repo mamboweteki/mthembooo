@@ -58,7 +58,7 @@ export default function Navbar() {
           <div className="shell flex items-center justify-between gap-4 w-full">
             <div className="flex items-center gap-5">
               <span className="mono-fine hidden sm:inline">
-                EST. 2015 &nbsp;·&nbsp; HARARE / JOHANNESBURG
+                EST. 2015 &nbsp;·&nbsp; HARARE / BULAWAYO / JOHANNESBURG
               </span>
               <span className="mono-fine sm:hidden">EST. 2015 · ZW / ZA</span>
               <span className="mono-fine hidden lg:inline text-[#C9AB74]">
@@ -66,8 +66,8 @@ export default function Navbar() {
               </span>
             </div>
             <div className="flex items-center gap-6">
-              <a href="tel:+263123456789" className="mono-fine hover:text-[#C9AB74] transition-colors">
-                +263 776476365 +2785346757
+              <a href="tel:+27785346757" className="mono-fine hover:text-[#C9AB74] transition-colors">
+                +27 785 346 757
               </a>
               <a
                 href="mailto:cnaengineers9@gmail.com"
