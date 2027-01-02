@@ -8,31 +8,31 @@ const SERVICE_BANNERS = [
   {
     title: "Brickwork & Plastering",
     description: "Quality bricklaying and plastering work for structural walls, partitions and decorative finishes.",
-    image: "/media/project-concrete.jpg",
+    image: "/media/IMG-20260522-WA0085.jpg",
     href: "/services/brickwork-plastering",
   },
   {
     title: "Roofing & Timberwork",
     description: "Roof construction, repair and refurbishment using timber frames and coverings.",
-    image: "/media/project-structure.jpg",
+    image: "/media/IMG-20260522-WA0086.jpg",
     href: "/services/roofing-timberwork",
   },
   {
     title: "Renovations & Refurbishing",
     description: "Structural and architectural transformation of existing spaces.",
-    image: "/media/site-crew.jpg",
+    image: "/media/IMG-20260522-WA0087.jpg",
     href: "/services/renovations-refurbishing",
   },
   {
     title: "Painting",
     description: "Interior and exterior painting services with proper surface preparation.",
-    image: "/media/industrial-004.jpg",
+    image: "/media/IMG-20260522-WA0090.jpg",
     href: "/services/painting",
   },
   {
     title: "Plumbing",
     description: "Complete plumbing installations, repairs and maintenance.",
-    image: "/media/industrial-002.jpg",
+    image: "/media/IMG-20260522-WA0092.jpg",
     href: "/services/plumbing",
   },
 ];

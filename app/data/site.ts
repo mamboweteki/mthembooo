@@ -19,7 +19,7 @@ export const PROJECTS: Project[] = [
     title: "Modern Family Home",
     category: "Residential",
     location: "Harare, Zimbabwe",
-    image: "/media/project-structure.jpg",
+    image: "/media/IMG-20260522-WA0085.jpg",
     description:
       "A four-bedroom residence organised around a single open-plan living volume, with deep overhangs for shade and cross-ventilation. Cast in-situ structural frame with locally sourced masonry infill.",
     year: "2024",
@@ -33,7 +33,7 @@ export const PROJECTS: Project[] = [
     title: "Commercial Complex",
     category: "Commercial",
     location: "Johannesburg, SA",
-    image: "/media/project-tower.jpg",
+    image: "/media/IMG-20260522-WA0086.jpg",
     description:
       "Multi-storey office and retail building with a reinforced concrete podium, column-grid upper floors and dedicated service risers for flexible tenant fit-outs.",
     year: "2023",
@@ -47,7 +47,7 @@ export const PROJECTS: Project[] = [
     title: "Luxury Apartments",
     category: "Residential",
     location: "Harare, Zimbabwe",
-    image: "/media/project-concrete.jpg",
+    image: "/media/IMG-20260522-WA0087.jpg",
     description:
       "High-end apartment complex with premium finishes, secure access control, backup power and water reticulation designed for uninterrupted occupation.",
     year: "2024",
@@ -61,7 +61,7 @@ export const PROJECTS: Project[] = [
     title: "Industrial Warehouse",
     category: "Industrial",
     location: "Bulawayo, Zimbabwe",
-    image: "/media/warehouse-1.jpg",
+    image: "/media/IMG-20260522-WA0088.jpg",
     description:
       "Large-scale warehouse facility with a long-span steel portal frame, reinforced concrete hardstand, dock levellers and clear-height logistics circulation.",
     year: "2023",
@@ -75,7 +75,7 @@ export const PROJECTS: Project[] = [
     title: "Townhouse Development",
     category: "Residential",
     location: "Pretoria, SA",
-    image: "/media/site-crew.jpg",
+    image: "/media/IMG-20260522-WA0090.jpg",
     description:
       "A cluster of contemporary townhouses set within shared landscaped courtyards, delivered with repeatable modular detailing to control cost and programme.",
     year: "2024",
@@ -89,7 +89,7 @@ export const PROJECTS: Project[] = [
     title: "Retail Center",
     category: "Commercial",
     location: "Harare, Zimbabwe",
-    image: "/media/industrial-002.jpg",
+    image: "/media/IMG-20260522-WA0092.jpg",
     description:
       "Contemporary shopping centre with diverse retail and dining tenancies, covered parking, generator backup and a central circulation court.",
     year: "2023",
@@ -103,7 +103,7 @@ export const PROJECTS: Project[] = [
     title: "Estate Development",
     category: "Residential",
     location: "Harare, Zimbabwe",
-    image: "/media/industrial-004.jpg",
+    image: "/media/IMG-20260522-WA0093.jpg",
     description:
       "Gated residential estate comprising luxury homes, clubhouse and recreational facilities, delivered in phased construction packages with shared civil infrastructure.",
     year: "2024",
